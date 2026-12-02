@@ -1,0 +1,36 @@
+Sistema Academico - Practica de desarrollo web
+Laravel 13 + Fortify + AdminLTE 4 + MySQL
+
+Integrantes:
+  - Roberto Jose Jarquin Romero
+  - Diego Morales
+
+Contenido
+  app/                controladores, modelos y proveedores (FortifyServiceProvider)
+  routes/web.php      ruta raiz y /dashboard protegida con middleware auth
+  resources/views/    auth/login.blade.php, auth/register.blade.php, dashboard.blade.php
+  resources/css/      adminlte.css (Bootstrap + Bootstrap Icons + AdminLTE)
+  resources/js/       adminlte.js
+  config/             fortify.php (features, home), adminlte.php
+  database/           migraciones
+  public/build/       recursos compilados por Vite
+  .env.example        plantilla de configuracion
+
+Instalacion
+  1. composer install
+  2. copiar .env.example a .env y ejecutar: php artisan key:generate
+  3. crear la base de datos: CREATE DATABASE sistema_academico;
+  4. configurar DB_DATABASE, DB_USERNAME y DB_PASSWORD en .env
+  5. php artisan migrate
+  6. npm install
+  7. npm run build
+  8. php artisan serve
+  9. abrir http://127.0.0.1:8000
+
+Usuario creado durante las pruebas
+  correo: roberto@sistema.test
+  contrasena: Password123
+
+Nota: la carpeta vendor/ y node_modules/ no se incluyen; se regeneran con
+composer install y npm install. El archivo .env real tampoco se incluye porque
+contiene credenciales locales.
